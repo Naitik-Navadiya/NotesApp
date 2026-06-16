@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-content">
+            <div class="header-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                    <line x1="10" y1="9" x2="8" y2="9"/>
+                </svg>
+            </div>
+            <div class="header-text">
+                <h1 class="app-title">Notes App</h1>
+                <p class="app-subtitle">Capture your thoughts, anytime</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <span class="header-badge">v1.0</span>
+        </div>
+    </header>
+
+    <!-- Create Note Section -->
+    <section class="create-note-card" aria-label="Create a new note">
+        <div class="input-group">
+            <label class="input-label" for="noteTitle">Title</label>
+            <input type="text" id="noteTitle" class="note-title-input" placeholder="e.g., Team meeting notes" autocomplete="off">
+        </div>
+        <div class="input-group">
+            <label class="input-label" for="noteDescription">Description</label>
+            <textarea id="noteDescription" class="note-description-textarea" placeholder="Write your note details..."></textarea>
+        </div>
+        <button id="create-note-btn" class="create-note-btn" type="button">
+            <span >➕</span> Create Note
+        </button>
+    </section>
+
+    <!-- Notes Display Section -->
+    <section class="notes-section" aria-label="Your notes collection">
+        <div class="notes-header">
+            <h2 class="notes-title">📋 All Notes</h2>
+        </div>
+
+        <!-- Notes grid with static sample cards (ready for dynamic backend) -->
+        <div class="notes-grid" id="notesGridContainer">
+
+        </div>
+        <!-- This empty message is hidden by default; can be shown later via backend logic -->
+        <div class="empty-notes-message" style="display: none;">
+            ✨ No notes yet. Create your first note above.
+        </div>
+    </section>
+</div>
+</body>
+<script src="script.js">
+
+</script>
+</html>
